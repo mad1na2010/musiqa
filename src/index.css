@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    /* Fonni biroz tozalaymiz, matnni to'qroq qilamiz */
+    @apply bg-[#f1f5f9] text-[#1e293b] dark:bg-[#0f172a] dark:text-slate-100;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .glass-card {
+    /* Kartalarni oqroq va soyasini aniqroq qilamiz */
+    @apply bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-md;
+  }
+
+  /* Sarlavhalar uchun maxsus klass */
+  .heading-primary {
+    @apply text-slate-900 dark:text-white font-black tracking-tight;
+  }
+}
+
+/* Fon effekti juda och bo'lishi kerak */
+.bg-mesh {
+  background-color: #f1f5f9;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.1) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(168, 85, 247, 0.05) 0px, transparent 50%);
+}
